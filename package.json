@@ -1,0 +1,53 @@
+{
+  "name": "leakveil",
+  "version": "0.1.0",
+  "description": "Zero-dependency secret scanner and deterministic token redactor for logs, .env files, and AI prompts.",
+  "main": "./src/index.js",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.js"
+    }
+  },
+  "bin": {
+    "leakveil": "./bin/leakveil.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint:rules": "node ./bin/leakveil.js rules",
+    "self-scan": "node ./bin/leakveil.js scan ."
+  },
+  "keywords": [
+    "security",
+    "secrets",
+    "redaction",
+    "api-keys",
+    "llm",
+    "prompt-security",
+    "dotenv",
+    "scanner",
+    "cli"
+  ],
+  "author": "Zohaib Ahmed (https://github.com/ZohaibAhmedOG)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZohaibAhmedOG/leakveil.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZohaibAhmedOG/leakveil/issues"
+  },
+  "homepage": "https://github.com/ZohaibAhmedOG/leakveil#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
