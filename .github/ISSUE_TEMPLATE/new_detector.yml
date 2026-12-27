@@ -1,0 +1,19 @@
+name: New Secret Detector
+description: Propose or claim a new service/provider token detector
+labels: ["enhancement", "good first issue"]
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider / Service Name
+      placeholder: e.g., Supabase, Cloudflare, Hugging Face
+    validations:
+      required: true
+  - type: textarea
+    id: format
+    attributes:
+      label: Token Format / Prefix Specification
+      description: Describe the public token prefix, length, character set, or official format specification (never paste real credentials!).
+      placeholder: e.g., Starts with `hf_` followed by 34 alphanumeric characters.
+    validations:
+      required: true
